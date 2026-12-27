@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Digital Clock</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <main class="clock-wrapper">
+    <section class="clock-card" aria-label="Digital Clock">
+      <div class="top-bar">
+        <span class="badge" id="formatLabel">24-HOUR</span>
+        <button type="button" class="toggle-btn" id="formatToggle" aria-pressed="false">
+          Switch to 12-Hour
+        </button>
+      </div>
+
+      <div class="time-row">
+        <div class="time-display" id="timeDisplay">00:00:00</div>
+        <div class="period-display" id="periodDisplay" aria-hidden="true"></div>
+      </div>
+
+      <div class="meta-row">
+        <div class="day-display" id="dayDisplay">Sunday</div>
+        <div class="date-display" id="dateDisplay">December 27, 2026</div>
+      </div>
+    </section>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
